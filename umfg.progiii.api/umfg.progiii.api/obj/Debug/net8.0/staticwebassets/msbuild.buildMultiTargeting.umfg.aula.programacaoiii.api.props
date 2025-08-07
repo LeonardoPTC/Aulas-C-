@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\umfg.aula.programacaoiii.api.props" />
+</Project>

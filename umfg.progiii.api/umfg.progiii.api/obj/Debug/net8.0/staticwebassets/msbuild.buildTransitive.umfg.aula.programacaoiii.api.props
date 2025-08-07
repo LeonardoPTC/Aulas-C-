@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\umfg.aula.programacaoiii.api.props" />
+</Project>
